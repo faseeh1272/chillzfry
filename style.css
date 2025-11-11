@@ -397,3 +397,38 @@ section.burger-section{
 section.burger-section img{
     border-radius: 8px;
 }
+
+/* section end */
+
+
+/* gyro section start */
+
+img.gyro-1{
+    width: 256px;
+    height: 256px;
+}
+/* gyro end */
+
+
+ div.fried-chicken-flex{
+    display: flex;
+ }
+
+ div.food-card{
+    width: 395px;
+    height: 190px;
+    border: 2px solid black;
+ }
+
+ div.left-side-image{
+    width: 40%;
+    
+ }
+
+ div.right-content{
+    width: 60%;
+ }
+
+
+
+ 
